@@ -1,0 +1,139 @@
+
+/* GENERAL SETTINGS */
+
+body {
+    background-color: #f4f7f4;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+
+/* MAIN HEADER */
+
+.submission-header {
+    background-color: #145c39;
+    color: white;
+    padding: 35px 15px;
+    border-radius: 10px;
+}
+
+.submission-header h1 {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.submission-header p {
+    margin-bottom: 0;
+}
+
+
+/* PHOTO SECTION */
+
+.photo-box {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.photo-box img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.photo-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.photo-buttons button {
+    flex: 1;
+}
+
+
+/* PERSONAL DETAILS */
+
+.details-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    height: 100%;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.details-box h2 {
+    color: #198754;
+    margin-bottom: 25px;
+}
+
+.details-box p {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+
+/* WEBSITE LINKS */
+
+.links-box {
+    background-color: #145c39;
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    height: 100%;
+}
+
+.links-box h3 {
+    margin-bottom: 25px;
+    font-size: 21px;
+}
+
+.links-box a {
+    color: white;
+    text-decoration: none;
+}
+
+.links-box a:hover {
+    color: #ffcc00;
+    text-decoration: underline;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #145c39;
+    color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .submission-header h1 {
+        font-size: 22px;
+    }
+
+    .photo-box img {
+        height: 280px;
+    }
+
+    .details-box {
+        padding: 20px;
+    }
+
+    .details-box p {
+        font-size: 15px;
+    }
+
+    .links-box {
+        padding: 20px;
+    }
+
+}
